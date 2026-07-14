@@ -1,0 +1,11 @@
+2026-07-14 17:14:25 - INFO - Job started
+2026-07-14 17:14:25 - INFO - Config loaded + validated -> seed=42, window=5, version=v1
+2026-07-14 17:14:25 - INFO - Random seed set to 42
+2026-07-14 17:14:26 - INFO - Rows loaded: 10000
+2026-07-14 17:14:26 - INFO - Close price range: min=41939.28, max=50949.16, mean=46028.68
+2026-07-14 17:14:26 - INFO - Dataset load completed in 41ms
+2026-07-14 17:14:26 - INFO - Computing rolling mean on 'close' with window=5
+2026-07-14 17:14:26 - INFO - Generating binary signal (1 if close > rolling_mean, else 0)
+2026-07-14 17:14:26 - INFO - Signal computation completed in 12ms
+2026-07-14 17:14:26 - INFO - Metrics summary -> rows_processed=9996, signal_rate=0.4991, latency_ms=57
+2026-07-14 17:14:26 - INFO - Job ended with status: success
